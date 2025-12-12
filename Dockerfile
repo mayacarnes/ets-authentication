@@ -5,11 +5,14 @@ FROM eclipse-temurin:25-jdk-jammy
 WORKDIR /app
 
 # Copy jar file
-COPY build/libs/analytics-service.jar app.jar
+COPY build/libs/ETS-0.0.1-SNAPSHOT.jar app.jar
 
 # Expose port (match your Spring Boot port)
-EXPOSE 8080
+EXPOSE 8082
 
 # Run the application
-ENTRYPOINT ["java","-jar","app.jar"]
+ENTRYPOINT ["java","-jar","/app/app.jar"]
+
+
+
 
